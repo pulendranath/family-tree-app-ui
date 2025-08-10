@@ -1,0 +1,81 @@
+.register-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #f4f6f8;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.register-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.register-group {
+  margin-bottom: 15px;
+}
+
+.register-label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.register-input {
+  width: 100%;
+  max-width: 95%;      /* 👈 Shrinks the width slightly from right */
+  padding: 10px 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+
+.register-btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.register-btn.primary {
+  background-color: #28a745;
+  color: white;
+}
+
+.register-btn.secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.register-message {
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.register-message.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.register-message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}

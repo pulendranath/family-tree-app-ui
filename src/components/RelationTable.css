@@ -1,0 +1,285 @@
+.relation-table-container {
+  margin-top: 20px;
+}
+
+.relation-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.relation-table th,
+.relation-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.relation-table .clickable {
+  color: blue;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.edit-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.delete-button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.relation-table-container {
+  margin-top: 20px;
+}
+
+.table-heading {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.relation-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.relation-table th,
+.relation-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.relation-table th {
+  background-color: #f0f0f0;
+}
+
+.clickable {
+  color: #007bff;
+  cursor: pointer;
+}
+.clickable-name {
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  color: #000;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.table-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.refresh-btn {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.tree-btn {
+  background-color: darkgreen;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .relation-table th,
+  .relation-table td {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+}
+.relation-table-container {
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.relation-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.relation-buttons button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.relation-buttons button:hover:not(.disabled) {
+  background-color: #0056b3;
+}
+
+.relation-buttons button.disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.relation-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.relation-table th,
+.relation-table td {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.relation-table th {
+  background-color: #f0f0f0;
+}
+
+.clickable {
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.clickable:hover {
+  color: #0056b3;
+}
+
+.empty-message {
+  color: gray;
+  font-style: italic;
+}
+.relation-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.relation-actions button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: none;
+  background-color: #eee;
+  cursor: pointer;
+}
+
+.relation-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.unified-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #1e2b3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.unified-button:hover:not(:disabled) {
+  background-color: #2d3e8c;
+}
+
+.unified-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+.unified-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-right: 6px;
+}
+
+.unified-button:hover {
+  background-color: #314561;
+}
+
+.unified-button.cancel-button {
+  background-color: #6c757d;
+}
+.unified-button svg,
+.unified-button img {
+  width: 16px;
+  height: 16px;
+}
+.unified-button.cancel-button:hover {
+  background-color: #5a6268;
+}
+
+.unified-button.danger {
+  background-color: #dc3545;
+}
+
+.unified-button.danger:hover {
+  background-color: #bd2130;
+}
+
+.unified-button.small {
+  font-size: 12px;
+  padding: 4px 8px;
+}
+

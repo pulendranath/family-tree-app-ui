@@ -1,0 +1,247 @@
+// familyData.js
+const familyData = [
+  {
+    "id": 1,
+    "firstName": "Mule",
+    "lastName": "rootfather",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": null,
+    "generation": 0,
+    "spouseId": null,
+    "fullName": "Mule rootfather"
+  },
+  {
+    "id": 3,
+    "firstName": "1st",
+    "lastName": "Father",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 1,
+    "generation": 1,
+    "spouseId": 4,
+    "fullName": "1st Father"
+  },
+  {
+    "id": 4,
+    "firstName": "1st",
+    "lastName": "Wife",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 1,
+    "generation": 2,
+    "spouseId": 3,
+    "fullName": "1st Wife"
+  },
+  {
+    "id": 5,
+    "firstName": "s",
+    "lastName": "1",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": 13,
+    "fullName": "s 1"
+  },
+  {
+    "id": 6,
+    "firstName": "s",
+    "lastName": "2",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": null,
+    "fullName": "s 2"
+  },
+  {
+    "id": 7,
+    "firstName": "s",
+    "lastName": "3",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": null,
+    "fullName": "s 3"
+  },
+  {
+    "id": 8,
+    "firstName": "s",
+    "lastName": "4",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": null,
+    "fullName": "s 4"
+  },
+  {
+    "id": 9,
+    "firstName": "s",
+    "lastName": "5",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": null,
+    "fullName": "s 5"
+  },
+  {
+    "id": 10,
+    "firstName": "s",
+    "lastName": "6",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": null,
+    "fullName": "s 6"
+  },
+  {
+    "id": 11,
+    "firstName": "s",
+    "lastName": "7",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": null,
+    "fullName": "s 7"
+  },
+  {
+    "id": 12,
+    "firstName": "s",
+    "lastName": "8",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 2,
+    "spouseId": null,
+    "fullName": "s 8"
+  },
+  {
+    "id": 13,
+    "firstName": "s1",
+    "lastName": "wife",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 3,
+    "generation": 3,
+    "spouseId": 5,
+    "fullName": "s1 wife"
+  },
+  {
+    "id": 14,
+    "firstName": "s1",
+    "lastName": "-1",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 5,
+    "generation": 3,
+    "spouseId": null,
+    "fullName": "s1 -1"
+  },
+  {
+    "id": 15,
+    "firstName": "s1",
+    "lastName": "-2",
+    "gender": "MALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 5,
+    "generation": 3,
+    "spouseId": null,
+    "fullName": "s1 -2"
+  },
+  {
+    "id": 16,
+    "firstName": "s1",
+    "lastName": "-3",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 5,
+    "generation": 3,
+    "spouseId": null,
+    "fullName": "s1 -3"
+  },
+  {
+    "id": 17,
+    "firstName": "s1",
+    "lastName": "-4",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 5,
+    "generation": 3,
+    "spouseId": null,
+    "fullName": "s1 -4"
+  },
+  {
+    "id": 18,
+    "firstName": "s1",
+    "lastName": "-5",
+    "gender": "FEMALE",
+    "dob": "1800-01-01",
+    "dod": null,
+    "parentId": 5,
+    "generation": 3,
+    "spouseId": null,
+    "fullName": "s1 -5"
+  },
+  {
+  "id": 57,
+  "firstName": "s1-1",
+  "lastName": "-1",
+  "gender": "MALE",
+  "dob": "1800-01-01",
+  "dod": null,
+  "parentId": 5,
+  "generation": 4,
+  "spouseId": null,
+  "fullName": "s1-1 -1"
+},
+{
+  "id": 58,
+  "firstName": "s1-1",
+  "lastName": "-2",
+  "gender": "MALE",
+  "dob": "1800-01-01",
+  "dod": null,
+  "parentId": 5,
+  "generation": 4,
+  "spouseId": null,
+  "fullName": "s1-1 -2"
+},
+{
+  "id": 59,
+  "firstName": "s1-1",
+  "lastName": "-3",
+  "gender": "FEMALE",
+  "dob": "1800-01-01",
+  "dod": null,
+  "parentId": 5,
+  "generation": 4,
+  "spouseId": null,
+  "fullName": "s1-1 -3"
+}
+
+];
+
+
+export default familyData;

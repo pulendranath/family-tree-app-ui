@@ -1,0 +1,149 @@
+:root {
+  --toolbar-bg: #eef6ff;
+  --toolbar-border: #d6e7ff;
+  --tree-bg: #ffffff;
+  --accent: #ffd066;
+  --gold: #ffd066;
+  --gold-dark: #cfa000;
+  --blue: #0b79ff;
+}
+
+/* toolbar */
+.toolbar-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 18px;
+  background: var(--toolbar-bg);
+  border-bottom: 1px solid var(--toolbar-border);
+  gap: 12px;
+  flex-wrap: wrap;
+  z-index: 5;
+}
+.toolbar-left { display: flex; align-items: center; gap: 8px; }
+.toolbar-center { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.toolbar-right { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+
+.back-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.zoom-btn, .export-btn {
+  background: #2d3a45;
+  color: #fff;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.export-btn { background: #444; }
+
+.toolbar-center label { font-weight: 500; margin-right: 6px; }
+.toolbar-center select { padding: 6px 8px; border-radius: 6px; border: 1px solid #ccc; font-size: 14px; }
+
+/* tree container */
+.tree-container {
+  width: 100%;
+  height: calc(100vh - 78px); /* space for toolbar/header */
+  background-color: var(--tree-bg);
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* node visuals */
+.avatar-circle {
+  fill: #3498db;
+  stroke: #2980b9;
+  stroke-width: 2px;
+  r: 40px;
+}
+.avatar-text { fill: #fff; font-size: 14px; font-weight: bold; }
+.full-name {
+  fill: #000;
+  font-weight: 600;
+  font-size: 12px;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 2px;
+}
+.avatar-image { image-rendering: -webkit-optimize-contrast; }
+
+/* link styles */
+.link-spouse { stroke: #e91e63; stroke-width: 2; }
+.link-child { stroke: #2196f3; stroke-width: 2; }
+
+/* fade-in */
+.fade-in { animation: nodeFadeIn 0.45s ease-in; }
+@keyframes nodeFadeIn { from { opacity: 0; transform: translateY(-6px);} to { opacity: 1; transform: translateY(0);} }
+
+/* ---------------- Highlight styles (static rings) ---------------- */
+/* outer blue ring (solid) */
+.outer-ring {
+  stroke: var(--blue);
+  stroke-width: 6;
+  fill: none;
+  opacity: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+/* golden ring */
+.gold-ring {
+  stroke: var(--gold);
+  stroke-width: 4;
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+/* white stroke around the image */
+.white-stroke {
+  stroke: #ffffff;
+  stroke-width: 4;
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+/* small hover/tooltip emphasis (optional) */
+.highlight-user:hover .full-name {
+  text-decoration: underline;
+}
+
+/* arrow and label */
+.highlight-arrow {
+  fill: var(--gold-dark);
+  stroke: none;
+}
+
+.highlight-label {
+  font-size: 12px;
+  fill: var(--gold-dark);
+  font-weight: 700;
+  text-transform: none;
+}
+
+/* responsive toolbar */
+@media (max-width: 800px) {
+  .toolbar-center { gap: 8px; }
+  .toolbar-right { gap: 6px; }
+  .zoom-btn, .export-btn { padding: 6px 8px; font-size: 13px; }
+}
+.highlight-label {
+  font-size: 14px;           
+  font-weight: bold;         
+  fill: #ff9800;             
+  text-anchor: middle;       
+  pointer-events: none;      
+  paint-order: stroke;       
+  stroke: #fff;              
+  stroke-width: 2px;         
+}
